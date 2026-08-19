@@ -1,23 +1,19 @@
-import React from 'react';
-import Hero from './components/Hero';
-import ExperienceList from './components/ExperienceList';
-import CertificationList from './components/CertificationList';
-import { portfolioData } from './data/portofolio';
+import React, { useState, useEffect } from 'react';
+import DesktopView from './components/DesktopView';
+import MobileView from './components/MobileView';
 
 const App: React.FC = () => {
-  return (
-    <div className="min-h-screen bg-gray-50 py-10 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto">
-        <Hero data={portfolioData} />
-        <ExperienceList experiences={portfolioData.experiences} />
-        <CertificationList certifications={portfolioData.certifications} />
-        
-        <footer className="mt-12 text-center text-gray-500 text-sm">
-          &copy; {new Date().getFullYear()} {portfolioData.name}. Dibuat menggunakan React & Tailwind CSS.
-        </footer>
-      </div>
-    </div>
-  );
+  const [isDesktop, setIsDesktop] = useState(window.innerWidth >= 1024);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsDesktop(window.innerWidth >= 1024);
+    };
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  return isDesktop ? <DesktopView /> : <MobileView />;
 };
 
 export default App;

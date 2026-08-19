@@ -1,0 +1,20 @@
+.scroll-float {
+  /* No overflow hidden here — let words handle their own clipping */
+}
+
+.scroll-float-text {
+  display: inline-block;
+}
+
+.word {
+  display: inline-block;
+  overflow: hidden;
+  padding-top: 0.1em;
+  padding-bottom: 0.25em;
+  margin-bottom: -0.25em;
+  vertical-align: bottom;
+}
+
+.char {
+  display: inline-block;
+}
