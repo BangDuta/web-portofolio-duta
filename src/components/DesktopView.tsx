@@ -412,7 +412,7 @@ const DesktopView: React.FC = () => {
           {/* Hero Left Content */}
           <div className="col-span-7 space-y-6">
             <span className="inline-block bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 border border-blue-100 dark:border-blue-900/50 px-3.5 py-1 rounded-full text-xs font-semibold tracking-wide uppercase">
-              Informatics Engineering Junior System & Developer
+              Informatics Engineering Senior System & Developer
             </span>
             <h1 className="text-[54px] font-extrabold tracking-tight leading-[1.08] text-slate-900 dark:text-white font-outfit">
               Muhammad Duta Zainul Hakim

@@ -535,7 +535,7 @@ const MobileView: React.FC = () => {
 
           <div className="space-y-2">
             <span className="inline-block bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 border border-blue-100 dark:border-blue-900/50 px-3 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase">
-              Informatics Engineering Junior System & Developer
+              Informatics Engineering Senior System & Developer
             </span>
             <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white font-outfit mt-2">
               Muhammad Duta Zainul Hakim
