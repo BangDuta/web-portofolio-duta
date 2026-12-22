@@ -7,43 +7,43 @@ import DomeGallery from './DomeGallery';
 gsap.registerPlugin(ScrollTrigger);
 const FigmaIcon = () => (
   <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M19 0H9.5C4.25 0 0 4.25 0 9.5C0 14.75 4.25 19 9.5 19H19V0Z" fill="#F24E1E"/>
-    <path d="M38 9.5C38 4.25 33.75 0 28.5 0H19V19H28.5C33.75 19 38 14.75 38 9.5Z" fill="#FF7262"/>
-    <path d="M19 19H9.5C4.25 19 0 23.25 0 28.5C0 33.75 4.25 38 9.5 38H19V19Z" fill="#A259FF"/>
-    <path d="M38 28.5C38 23.25 33.75 19 28.5 19H19V38H28.5C33.75 38 38 33.75 38 28.5Z" fill="#1ABC9C"/>
-    <path d="M9.5 38C4.25 38 0 42.25 0 47.5C0 52.75 4.25 57 9.5 57C14.75 57 19 52.75 19 47.5V38H9.5Z" fill="#0ACF83"/>
+    <path d="M19 0H9.5C4.25 0 0 4.25 0 9.5C0 14.75 4.25 19 9.5 19H19V0Z" fill="#F24E1E" />
+    <path d="M38 9.5C38 4.25 33.75 0 28.5 0H19V19H28.5C33.75 19 38 14.75 38 9.5Z" fill="#FF7262" />
+    <path d="M19 19H9.5C4.25 19 0 23.25 0 28.5C0 33.75 4.25 38 9.5 38H19V19Z" fill="#A259FF" />
+    <path d="M38 28.5C38 23.25 33.75 19 28.5 19H19V38H28.5C33.75 38 38 33.75 38 28.5Z" fill="#1ABC9C" />
+    <path d="M9.5 38C4.25 38 0 42.25 0 47.5C0 52.75 4.25 57 9.5 57C14.75 57 19 52.75 19 47.5V38H9.5Z" fill="#0ACF83" />
   </svg>
 );
 
 const FlutterIcon = () => (
   <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M14.288 0L2.25 12.038L5.963 15.75L21.75 0H14.288Z" fill="#41D0FD"/>
-    <path d="M14.288 12.038L9.775 16.55L14.288 21.063H21.75L14.288 12.038Z" fill="#02569B"/>
-    <path d="M9.775 16.55L5.963 12.738L2.25 16.55L6.063 20.363L9.775 16.55Z" fill="#0175C2"/>
+    <path d="M14.288 0L2.25 12.038L5.963 15.75L21.75 0H14.288Z" fill="#41D0FD" />
+    <path d="M14.288 12.038L9.775 16.55L14.288 21.063H21.75L14.288 12.038Z" fill="#02569B" />
+    <path d="M9.775 16.55L5.963 12.738L2.25 16.55L6.063 20.363L9.775 16.55Z" fill="#0175C2" />
   </svg>
 );
 
 const ReactIcon = () => (
   <svg className="w-6 h-6 flex-shrink-0" viewBox="-11.5 -10.2 23 20.4" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="0" cy="0" r="2.05" fill="#61DAFB"/>
+    <circle cx="0" cy="0" r="2.05" fill="#61DAFB" />
     <g stroke="#61DAFB" strokeWidth="1">
-      <ellipse rx="11" ry="4.2"/>
-      <ellipse rx="11" ry="4.2" transform="rotate(60)"/>
-      <ellipse rx="11" ry="4.2" transform="rotate(120)"/>
+      <ellipse rx="11" ry="4.2" />
+      <ellipse rx="11" ry="4.2" transform="rotate(60)" />
+      <ellipse rx="11" ry="4.2" transform="rotate(120)" />
     </g>
   </svg>
 );
 
 const NodeJSIcon = () => (
   <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M12 2L3.5 7v10L12 22l8.5-5V7L12 2zm6 14.5l-6 3.5-6-3.5V7.5l6-3.5 6 3.5v9z" fill="#339933"/>
-    <circle cx="12" cy="12" r="3" fill="#339933"/>
+    <path d="M12 2L3.5 7v10L12 22l8.5-5V7L12 2zm6 14.5l-6 3.5-6-3.5V7.5l6-3.5 6 3.5v9z" fill="#339933" />
+    <circle cx="12" cy="12" r="3" fill="#339933" />
   </svg>
 );
 
 const DatabaseIcon = () => (
   <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M19.06 13.1c-.2-.68-.82-1.1-1.53-1.1h-2.56c.07-.3.12-.6.12-.92 0-2.48-2.02-4.5-4.5-4.5s-4.5 2.02-4.5 4.5c0 .32.05.62.12.92H3.66c-.72 0-1.33.42-1.53 1.1-.25.86.06 1.78.77 2.27l3.6 2.48c.45.3 1 .47 1.55.47h6.9c.55 0 1.1-.17 1.55-.47l3.6-2.48c.7-.49 1.02-1.41.77-2.27zM9.59 11.08c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5z" fill="#336791"/>
+    <path d="M19.06 13.1c-.2-.68-.82-1.1-1.53-1.1h-2.56c.07-.3.12-.6.12-.92 0-2.48-2.02-4.5-4.5-4.5s-4.5 2.02-4.5 4.5c0 .32.05.62.12.92H3.66c-.72 0-1.33.42-1.53 1.1-.25.86.06 1.78.77 2.27l3.6 2.48c.45.3 1 .47 1.55.47h6.9c.55 0 1.1-.17 1.55-.47l3.6-2.48c.7-.49 1.02-1.41.77-2.27zM9.59 11.08c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5z" fill="#336791" />
   </svg>
 );
 
@@ -55,9 +55,35 @@ const DockerIcon = () => (
 
 const SparklesIcon = () => (
   <svg className="w-6 h-6 flex-shrink-0 text-blue-600 dark:text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
-    <path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5.5z"/>
-    <path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1.5z"/>
+    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+    <path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5.5z" />
+    <path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1.5z" />
+  </svg>
+);
+
+const GitHubIcon = () => (
+  <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+    <path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+  </svg>
+);
+
+const LinkedInIcon = () => (
+  <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.25a1.62 1.62 0 0 0-1.63 1.63 1.62 1.62 0 0 0 1.63 1.62 1.63 1.63 0 0 0 1.63-1.62c0-.9-.73-1.63-1.63-1.63z" />
+  </svg>
+);
+
+const InstagramIcon = () => (
+  <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+  </svg>
+);
+
+const XIcon = () => (
+  <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
   </svg>
 );
 
@@ -207,39 +233,39 @@ const DesktopView: React.FC = () => {
 
   // Photo Album states
   const [albumPhotos, setAlbumPhotos] = useState([
-    { 
-      id: 1, 
-      src: '/cert_cloud_fundamentals.png', 
-      title: 'Cloud Computing Fundamentals', 
+    {
+      id: 1,
+      src: '/cert_cloud_fundamentals.png',
+      title: 'Cloud Computing Fundamentals',
       desc: 'Issued by IBM SkillsBuild. Demonstrates verified foundational knowledge of cloud models, virtualization, cloud service architectures, and hosting providers.',
       verifyUrl: 'https://www.credly.com/badges/d2029663-8d6b-4f70-a5f0-134daec11c2c',
       pdfUrl: '/cert_cloud_fundamentals.pdf'
     },
-    { 
-      id: 2, 
-      src: '/cert_journey_orchestrating.png', 
-      title: 'Journey to Cloud: Orchestrating your Solution', 
+    {
+      id: 2,
+      src: '/cert_journey_orchestrating.png',
+      title: 'Journey to Cloud: Orchestrating your Solution',
       desc: 'Issued by IBM SkillsBuild. Represents 20 hours of training in cloud orchestration tools, deployments, automation templates, and multi-tenant environment management.',
       pdfUrl: '/cert_journey_orchestrating.pdf'
     },
-    { 
-      id: 3, 
-      src: '/cert_cisco_linux.png', 
-      title: 'Partner: NDG Linux Unhatched', 
+    {
+      id: 3,
+      src: '/cert_cisco_linux.png',
+      title: 'Partner: NDG Linux Unhatched',
       desc: 'Issued by Cisco Networking Academy. Verifies hands-on command-line expertise, Linux directory layout, permissions, scripting fundamentals, and system configuration.',
       pdfUrl: '/cert_cisco_linux.pdf'
     },
-    { 
-      id: 4, 
-      src: '/cert_journey_transforming.png', 
-      title: 'Journey to Cloud: Transforming your Culture', 
+    {
+      id: 4,
+      src: '/cert_journey_transforming.png',
+      title: 'Journey to Cloud: Transforming your Culture',
       desc: 'Issued by IBM SkillsBuild. Represents 10 hours of training in modern software engineering culture, DevOps methodologies, collaboration paradigms, and cloud migration frameworks.',
       pdfUrl: '/cert_journey_transforming.pdf'
     },
-    { 
-      id: 5, 
-      src: '/cert_journey_envisioning.png', 
-      title: 'Journey to Cloud: Envisioning Your Solution', 
+    {
+      id: 5,
+      src: '/cert_journey_envisioning.png',
+      title: 'Journey to Cloud: Envisioning Your Solution',
       desc: 'Issued by IBM SkillsBuild. Represents 5 hours of foundational solutioning, architecting options, mapping business goals to cloud technology, and design thinking.',
       pdfUrl: '/cert_journey_envisioning.pdf'
     },
@@ -342,27 +368,172 @@ const DesktopView: React.FC = () => {
       {/* Global Interactive Background Materials */}
       <div className="pointer-events-none fixed inset-0 -z-40 overflow-hidden">
         {/* Dynamic Spotlight Glow */}
-        <div 
-          className="absolute inset-0 opacity-40 dark:opacity-30 transition-opacity duration-500" 
+        <div
+          className="absolute inset-0 opacity-40 dark:opacity-30 transition-opacity duration-500"
           style={{
             background: `radial-gradient(800px circle at var(--bg-mouse-x, 50vw) var(--bg-mouse-y, 50vh), rgba(14, 165, 233, 0.08), rgba(234, 179, 8, 0.04) 50%, transparent 100%)`
           }}
         />
         {/* Floating Parallax Material Orb 1 */}
-        <div 
+        <div
           className="absolute top-[20%] left-[10%] w-[350px] h-[350px] bg-gradient-to-br from-sky-400/15 to-yellow-300/10 dark:from-sky-500/10 dark:to-yellow-500/5 rounded-full blur-3xl transition-transform duration-300 ease-out"
           style={{
             transform: `translate3d(var(--bg-parallax-x, 0px), var(--bg-parallax-y, 0px), 0)`
           }}
         />
         {/* Floating Parallax Material Orb 2 */}
-        <div 
+        <div
           className="absolute bottom-[25%] right-[5%] w-[450px] h-[450px] bg-gradient-to-tl from-yellow-300/15 to-sky-300/10 dark:from-yellow-500/10 dark:to-sky-500/5 rounded-full blur-3xl transition-transform duration-300 ease-out"
           style={{
             transform: `translate3d(calc(var(--bg-parallax-x, 0px) * -1.2), calc(var(--bg-parallax-y, 0px) * -1.2), 0)`
           }}
         />
       </div>
+
+      {/* ========================================================================= */}
+      {/* DESKTOP SIDE RAILS & AMBIENT FX (VISIBLE ON SCREENS >= 1380px)            */}
+      {/* ========================================================================= */}
+
+      {/* --- LEFT SIDE: Example 2 - Aksen Visual Blueprint Grid Lines --- */}
+      <div
+        className="pointer-events-none fixed left-0 top-0 bottom-0 w-[calc((100vw-1200px)/2)] hidden min-[1380px]:block overflow-hidden -z-30 select-none"
+        aria-hidden="true"
+      >
+        {/* Blueprint fine coordinate grid */}
+        <div
+          className="absolute inset-0 opacity-[0.06] dark:opacity-[0.14]"
+          style={{
+            backgroundImage: `
+              linear-gradient(to right, rgba(59, 130, 246, 0.4) 1px, transparent 1px),
+              linear-gradient(to bottom, rgba(59, 130, 246, 0.4) 1px, transparent 1px)
+            `,
+            backgroundSize: '48px 48px'
+          }}
+        />
+        {/* Subtle engineering crosshairs & vertical alignment line */}
+        <div className="absolute right-6 top-1/4 text-blue-500/30 dark:text-blue-400/25 font-mono text-xs">+</div>
+        <div className="absolute right-6 top-1/2 text-blue-500/30 dark:text-blue-400/25 font-mono text-xs">+</div>
+        <div className="absolute right-6 top-3/4 text-blue-500/30 dark:text-blue-400/25 font-mono text-xs">+</div>
+        <div className="absolute right-6 top-24 bottom-24 w-px border-r border-dashed border-blue-500/15 dark:border-blue-400/15" />
+      </div>
+
+      {/* --- LEFT SIDE: Example 1 - Fixed Social Icons Dock --- */}
+      <aside
+        className="fixed left-5 2xl:left-8 top-[32%] -translate-y-1/2 z-40 hidden min-[1380px]:flex flex-col items-center gap-3.5 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800/80 rounded-2xl py-4 px-2.5 shadow-[0_10px_30px_rgba(0,0,0,0.06)] dark:shadow-[0_10px_30px_rgba(0,0,0,0.4)] transition-all duration-300 group"
+        aria-label="Social Navigation"
+      >
+        {[
+          { icon: <GitHubIcon />, href: 'https://github.com/BangDuta', label: 'GitHub' },
+          { icon: <LinkedInIcon />, href: 'https://www.linkedin.com/in/dutazaha/', label: 'LinkedIn' },
+          { icon: <InstagramIcon />, href: 'https://www.instagram.com/duta.jpeg/', label: 'Instagram' },
+          { icon: <XIcon />, href: 'https://x.com/MuhDuta3', label: 'X (Twitter)' },
+        ].map((item) => (
+          <a
+            key={item.label}
+            href={item.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={item.label}
+            className="relative group/icon p-2 rounded-xl text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-blue-50/80 dark:hover:bg-slate-800/80 transition-all duration-200 hover:scale-110"
+          >
+            {item.icon}
+            {/* Tooltip on hover */}
+            <span className="absolute left-full ml-3 px-2 py-1 bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-[10px] font-bold rounded-md opacity-0 pointer-events-none group-hover/icon:opacity-100 transition-opacity whitespace-nowrap shadow-md z-50">
+              {item.label}
+            </span>
+          </a>
+        ))}
+      </aside>
+
+      {/* --- LEFT SIDE: Example 3 - Code Editor & Line Numbers --- */}
+      <div
+        className="pointer-events-none fixed left-6 2xl:left-8 bottom-12 z-30 hidden min-[1380px]:flex flex-col items-center gap-1.5 font-mono text-[11px] text-slate-300 dark:text-slate-700/60 select-none"
+        aria-hidden="true"
+      >
+        {['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15'].map((num) => (
+          <span key={num} className="leading-none transition-colors duration-200 hover:text-blue-500">
+            {num}
+          </span>
+        ))}
+      </div>
+
+      {/* --- RIGHT SIDE: Example 3 - Dot Matrix & Ambient Glow FX --- */}
+      <div
+        className="pointer-events-none fixed right-0 top-0 bottom-0 w-[calc((100vw-1200px)/2)] hidden min-[1380px]:block overflow-hidden -z-30 select-none"
+        aria-hidden="true"
+      >
+        {/* Pola Titik (Dot Matrix Grid) at Top-Right */}
+        <div
+          className="absolute top-10 right-4 w-60 h-72 opacity-20 dark:opacity-25"
+          style={{
+            backgroundImage: `radial-gradient(circle, rgba(59, 130, 246, 0.5) 1.5px, transparent 1.5px)`,
+            backgroundSize: '20px 20px'
+          }}
+        />
+        {/* Ambient Warm Orange/Amber Glow at Bottom-Right */}
+        <div className="absolute bottom-8 right-0 w-[400px] h-[400px] bg-gradient-to-tl from-amber-500/20 via-orange-500/10 to-transparent rounded-full blur-3xl opacity-60 dark:opacity-40" />
+      </div>
+
+      {/* --- RIGHT SIDE: Example 1 - Fixed Floating Sidebar (Vertical Text) --- */}
+      <aside
+        className="fixed right-5 2xl:right-8 top-[32%] -translate-y-1/2 z-40 hidden min-[1380px]:flex flex-col items-center"
+        aria-label="Direct Email Link"
+      >
+        <a
+          href="mailto:dutapintar999@gmail.com"
+          className="group relative p-[1px] rounded-2xl bg-gradient-to-b from-amber-500/40 via-sky-500/30 to-blue-600/40 shadow-[0_10px_30px_rgba(245,158,11,0.08)] hover:shadow-blue-500/20 transition-all duration-300 hover:scale-[1.02]"
+          title="Direct Email: dutapintar999@gmail.com"
+        >
+          <div className="bg-white/85 dark:bg-slate-900/90 backdrop-blur-xl rounded-2xl py-6 px-2.5 flex flex-col items-center gap-3">
+            {/* Top Indicator Dot */}
+            <div className="w-1.5 h-1.5 rounded-full bg-amber-500/70 group-hover:bg-amber-500 transition-colors" />
+
+            {/* Rotated Vertical Text */}
+            <span
+              className="font-mono text-xs tracking-wider text-slate-600 dark:text-slate-300 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors select-none"
+              style={{ writingMode: 'vertical-rl' }}
+            >
+              Contact: dutapintar999@gmail.com
+            </span>
+
+            {/* Mail Icon at Bottom */}
+            <svg className="w-3.5 h-3.5 text-slate-400 group-hover:text-blue-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+        </a>
+      </aside>
+
+      {/* --- RIGHT SIDE: Example 2 - Floating Status Badge (Quick Info) --- */}
+      <div
+        className="fixed right-5 2xl:right-8 top-[62%] -translate-y-1/2 z-40 hidden min-[1380px]:block"
+        aria-label="Availability Status"
+      >
+        <a
+          href="https://qqltech.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group flex items-center gap-2.5 px-4 py-3 rounded-full bg-white/85 dark:bg-slate-900/90 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800/80 hover:border-emerald-500/50 shadow-[0_10px_30px_rgba(0,0,0,0.06)] dark:shadow-[0_10px_30px_rgba(0,0,0,0.4)] transition-all duration-300 hover:scale-[1.03]"
+          title="Currently intern at qqltech.com (Visit Website)"
+        >
+          {/* Pulsing Green Beacon */}
+          <span className="relative flex h-2.5 w-2.5 flex-shrink-0">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
+          </span>
+
+          {/* Status Label */}
+          <span className="text-xs font-medium text-slate-700 dark:text-slate-200 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors whitespace-nowrap">
+            Currently intern at <span className="font-semibold underline underline-offset-2">qqltech.com</span>
+          </span>
+
+          {/* External Link Arrow */}
+          <svg className="w-3 h-3 text-slate-400 group-hover:text-emerald-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      </div>
+
       {/* Navbar */}
       <header className="sticky top-0 z-50 bg-[#f8fafe]/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-100 dark:border-slate-900 px-12 py-5 flex items-center justify-between transition-colors duration-300">
         <div className="flex items-center gap-2">
@@ -418,7 +589,7 @@ const DesktopView: React.FC = () => {
               Muhammad Duta Zainul Hakim
             </h1>
             <p className="text-lg text-slate-500 dark:text-slate-400 leading-relaxed max-w-xl">
-              Seasoned IT Professional with over 10 years of experience in cloud architecture, network security, and full-stack implementation. Specializing in high-performance computing environments and mission-critical system reliability.
+              Seasoned IT Professional with over 1 years of experience in cloud architecture, network security, and full-stack implementation. Specializing in high-performance computing environments and mission-critical system reliability.
             </p>
             <div className="flex items-center gap-4 pt-2">
               <a
@@ -481,11 +652,10 @@ const DesktopView: React.FC = () => {
                 return (
                   <div
                     key={skill.title}
-                    className={`bg-white dark:bg-slate-900/40 border ${
-                      skill.isFeatured
-                        ? 'border-blue-500 dark:border-blue-500 shadow-md shadow-blue-500/5'
-                        : 'border-blue-100 dark:border-slate-800/80'
-                    } rounded-3xl p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-all glow-card tilt-card reveal-on-scroll ${colSpan}`}
+                    className={`bg-white dark:bg-slate-900/40 border ${skill.isFeatured
+                      ? 'border-blue-500 dark:border-blue-500 shadow-md shadow-blue-500/5'
+                      : 'border-blue-100 dark:border-slate-800/80'
+                      } rounded-3xl p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-all glow-card tilt-card reveal-on-scroll ${colSpan}`}
                     onMouseMove={handleCardMouseMove}
                     onMouseLeave={handleCardMouseLeave}
                   >
@@ -516,11 +686,10 @@ const DesktopView: React.FC = () => {
                         {skill.tags.map((tag) => (
                           <span
                             key={tag}
-                            className={`${
-                            skill.isFeatured
+                            className={`${skill.isFeatured
                               ? 'bg-blue-600 text-white border border-blue-400'
                               : 'bg-blue-50/50 dark:bg-blue-950/20 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-800'
-                          } text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm`}
+                              } text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm`}
                           >
                             {tag}
                           </span>
@@ -557,7 +726,7 @@ const DesktopView: React.FC = () => {
           <div className="grid grid-cols-2 gap-8">
             {/* Project 1 */}
             <div className="group space-y-4 reveal-on-scroll">
-              <div 
+              <div
                 className="overflow-hidden rounded-2xl border border-slate-100 dark:border-slate-800/80 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-all glow-card tilt-card"
                 onMouseMove={handleCardMouseMove}
                 onMouseLeave={handleCardMouseLeave}
@@ -590,7 +759,7 @@ const DesktopView: React.FC = () => {
 
             {/* Project 2 */}
             <div className="group space-y-4 reveal-on-scroll">
-              <div 
+              <div
                 className="overflow-hidden rounded-2xl border border-slate-100 dark:border-slate-800/80 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-all glow-card tilt-card"
                 onMouseMove={handleCardMouseMove}
                 onMouseLeave={handleCardMouseLeave}
@@ -612,6 +781,72 @@ const DesktopView: React.FC = () => {
                   </p>
                   <div className="flex flex-wrap gap-2 pt-2">
                     {['Flutter', 'Node.js', 'Express', 'Firestore'].map((tag) => (
+                      <span key={tag} className="bg-slate-50 dark:bg-slate-950 border border-slate-100 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-xs font-semibold px-2.5 py-1 rounded">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Project 3 - HRIS MSC */}
+            <div className="group space-y-4 reveal-on-scroll">
+              <div
+                className="overflow-hidden rounded-2xl border border-slate-100 dark:border-slate-800/80 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-all glow-card tilt-card h-full"
+                onMouseMove={handleCardMouseMove}
+                onMouseLeave={handleCardMouseLeave}
+              >
+                <div className="h-64 overflow-hidden bg-black relative">
+                  <img
+                    src="/project_hris_msc.jpg"
+                    alt="Human Resource Information System - MSC"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-102"
+                  />
+                </div>
+                <div className="p-6 space-y-3">
+                  <div className="flex justify-between items-center gap-3">
+                    <h3 className="text-xl font-bold text-slate-900 dark:text-white font-outfit">Human Resource Information System - MSC</h3>
+                    <span className="text-slate-400 font-mono text-sm font-semibold flex-shrink-0">2026</span>
+                  </div>
+                  <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Developed printout and data filtering features to streamline HR reporting, employee lookup, and overtime recap workflows.
+                  </p>
+                  <div className="flex flex-wrap gap-2 pt-2">
+                    {['PostgreSQL', 'Blade', 'PHP'].map((tag) => (
+                      <span key={tag} className="bg-slate-50 dark:bg-slate-950 border border-slate-100 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-xs font-semibold px-2.5 py-1 rounded">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Project 4 - HRIS BBS */}
+            <div className="group space-y-4 reveal-on-scroll">
+              <div
+                className="overflow-hidden rounded-2xl border border-slate-100 dark:border-slate-800/80 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-all glow-card tilt-card h-full"
+                onMouseMove={handleCardMouseMove}
+                onMouseLeave={handleCardMouseLeave}
+              >
+                <div className="h-64 overflow-hidden bg-black relative">
+                  <img
+                    src="/project_hris_bbs.png"
+                    alt="Human Resource Information System - BBS"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-102"
+                  />
+                </div>
+                <div className="p-6 space-y-3">
+                  <div className="flex justify-between items-center gap-3">
+                    <h3 className="text-xl font-bold text-slate-900 dark:text-white font-outfit">Human Resource Information System - BBS</h3>
+                    <span className="text-slate-400 font-mono text-sm font-semibold flex-shrink-0">2026</span>
+                  </div>
+                  <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Developed payroll calculation and approval workflows for leave and overtime submissions, including salary and overtime payroll processing.
+                  </p>
+                  <div className="flex flex-wrap gap-2 pt-2">
+                    {['PostgreSQL', 'Blade', 'PHP'].map((tag) => (
                       <span key={tag} className="bg-slate-50 dark:bg-slate-950 border border-slate-100 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-xs font-semibold px-2.5 py-1 rounded">
                         {tag}
                       </span>
@@ -643,7 +878,7 @@ const DesktopView: React.FC = () => {
             <div className="relative bg-white dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-850 p-6 pl-10 shadow-sm flex flex-col md:flex-row md:items-start justify-between gap-4 reveal-on-scroll">
               <div className="absolute left-6 top-7 w-3 h-3 rounded-full bg-blue-600 border-[3px] border-blue-50 dark:border-slate-900 ring-2 ring-blue-500/20" />
               <div className="space-y-2 max-w-3xl">
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white font-outfit">Full Stack developer , ERP Architect </h3>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white font-outfit">Full Stack developer , ERP & HRIS Architect </h3>
                 <p className="text-slate-400 dark:text-slate-500 text-sm font-semibold">
                   Quantum Leap <span className="font-light">| Rungkut Asri , Surabaya</span>
                 </p>
@@ -779,9 +1014,8 @@ const DesktopView: React.FC = () => {
                       zIndex,
                       opacity,
                     }}
-                    className={`absolute w-full h-full rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl transition-all duration-300 touch-pan-y ${
-                      isTop ? 'cursor-grab active:cursor-grabbing' : 'pointer-events-none'
-                    }`}
+                    className={`absolute w-full h-full rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl transition-all duration-300 touch-pan-y ${isTop ? 'cursor-grab active:cursor-grabbing' : 'pointer-events-none'
+                      }`}
                     onMouseDown={isTop ? handlePhotoMouseDown : undefined}
                     onMouseMove={isTop ? handlePhotoMouseMove : undefined}
                     onMouseUp={isTop ? handlePhotoMouseUp : undefined}
@@ -878,8 +1112,8 @@ const DesktopView: React.FC = () => {
                 </div>
                 <div>
                   <p className="text-xs uppercase font-bold text-slate-400 tracking-wider">Professional Email</p>
-                  <a href="mailto:contact.dutahakim@gmail.com" className="text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                    contact.dutahakim@gmail.com
+                  <a href="mailto:dutapintar999@gmail.com" className="text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                    dutapintar999@gmail.com
                   </a>
                 </div>
               </div>
@@ -887,7 +1121,7 @@ const DesktopView: React.FC = () => {
               <div className="flex items-center gap-4">
                 <div className="w-10 h-10 rounded-full bg-blue-50 dark:bg-blue-950/30 text-blue-600 dark:text-blue-400 flex items-center justify-center border border-blue-100 dark:border-blue-900/30">
                   <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.451L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.45 5.511 0 9.998-4.486 10-9.997.001-2.67-1.03-5.18-2.903-7.051C16.49 1.684 13.979.651 11.999.65 6.491.65 2.007 5.132 2.003 10.64c-.001 1.765.485 3.49 1.408 5.013l-.927 3.39 3.484-.914zM18.23 15.65c-.3-.15-1.78-.88-2.06-.98-.28-.1-.49-.15-.69.15-.2.3-.78.98-.96 1.18-.18.2-.36.23-.66.08-1.59-.8-2.58-1.43-3.57-3.13-.26-.45-.26-.88-.08-1.06.16-.16.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.6-.09-.15-.69-1.66-.95-2.28-.25-.61-.51-.52-.69-.53-.18-.01-.39-.01-.6-.01-.21 0-.55.08-.84.4-.29.32-1.1.98-1.1 2.4 0 1.42 1.03 2.8 1.17 2.99.14.19 2.03 3.1 4.92 4.35.69.3 1.23.48 1.65.61.69.22 1.32.19 1.82.11.56-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.12-.29-.2-.59-.35z"/>
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.451L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.45 5.511 0 9.998-4.486 10-9.997.001-2.67-1.03-5.18-2.903-7.051C16.49 1.684 13.979.651 11.999.65 6.491.65 2.007 5.132 2.003 10.64c-.001 1.765.485 3.49 1.408 5.013l-.927 3.39 3.484-.914zM18.23 15.65c-.3-.15-1.78-.88-2.06-.98-.28-.1-.49-.15-.69.15-.2.3-.78.98-.96 1.18-.18.2-.36.23-.66.08-1.59-.8-2.58-1.43-3.57-3.13-.26-.45-.26-.88-.08-1.06.16-.16.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.6-.09-.15-.69-1.66-.95-2.28-.25-.61-.51-.52-.69-.53-.18-.01-.39-.01-.6-.01-.21 0-.55.08-.84.4-.29.32-1.1.98-1.1 2.4 0 1.42 1.03 2.8 1.17 2.99.14.19 2.03 3.1 4.92 4.35.69.3 1.23.48 1.65.61.69.22 1.32.19 1.82.11.56-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.12-.29-.2-.59-.35z" />
                   </svg>
                 </div>
                 <div>
@@ -921,25 +1155,23 @@ const DesktopView: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setContactMode('whatsapp')}
-                  className={`flex items-center justify-center gap-2 font-bold text-xs px-6 py-3.5 rounded-lg shadow-sm transition-all duration-200 uppercase flex-1 w-full ${
-                    contactMode === 'whatsapp'
-                      ? 'bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-500 dark:hover:bg-blue-600'
-                      : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
-                  }`}
+                  className={`flex items-center justify-center gap-2 font-bold text-xs px-6 py-3.5 rounded-lg shadow-sm transition-all duration-200 uppercase flex-1 w-full ${contactMode === 'whatsapp'
+                    ? 'bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-500 dark:hover:bg-blue-600'
+                    : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
+                    }`}
                 >
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.451L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.45 5.511 0 9.998-4.486 10-9.997.001-2.67-1.03-5.18-2.903-7.051C16.49 1.684 13.979.651 11.999.65 6.491.65 2.007 5.132 2.003 10.64c-.001 1.765.485 3.49 1.408 5.013l-.927 3.39 3.484-.914zM18.23 15.65c-.3-.15-1.78-.88-2.06-.98-.28-.1-.49-.15-.69.15-.2.3-.78.98-.96 1.18-.18.2-.36.23-.66.08-1.59-.8-2.58-1.43-3.57-3.13-.26-.45-.26-.88-.08-1.06.16-.16.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.6-.09-.15-.69-1.66-.95-2.28-.25-.61-.51-.52-.69-.53-.18-.01-.39-.01-.6-.01-.21 0-.55.08-.84.4-.29.32-1.1.98-1.1 2.4 0 1.42 1.03 2.8 1.17 2.99.14.19 2.03 3.1 4.92 4.35.69.3 1.23.48 1.65.61.69.22 1.32.19 1.82.11.56-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.12-.29-.2-.59-.35z"/>
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.451L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.45 5.511 0 9.998-4.486 10-9.997.001-2.67-1.03-5.18-2.903-7.051C16.49 1.684 13.979.651 11.999.65 6.491.65 2.007 5.132 2.003 10.64c-.001 1.765.485 3.49 1.408 5.013l-.927 3.39 3.484-.914zM18.23 15.65c-.3-.15-1.78-.88-2.06-.98-.28-.1-.49-.15-.69.15-.2.3-.78.98-.96 1.18-.18.2-.36.23-.66.08-1.59-.8-2.58-1.43-3.57-3.13-.26-.45-.26-.88-.08-1.06.16-.16.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.6-.09-.15-.69-1.66-.95-2.28-.25-.61-.51-.52-.69-.53-.18-.01-.39-.01-.6-.01-.21 0-.55.08-.84.4-.29.32-1.1.98-1.1 2.4 0 1.42 1.03 2.8 1.17 2.99.14.19 2.03 3.1 4.92 4.35.69.3 1.23.48 1.65.61.69.22 1.32.19 1.82.11.56-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.12-.29-.2-.59-.35z" />
                   </svg>
                   WhatsApp
                 </button>
                 <button
                   type="button"
                   onClick={() => setContactMode('email')}
-                  className={`flex items-center justify-center gap-2 font-bold text-xs px-6 py-3.5 rounded-lg shadow-sm transition-all duration-200 uppercase flex-1 w-full ${
-                    contactMode === 'email'
-                      ? 'bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-500 dark:hover:bg-blue-600'
-                      : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
-                  }`}
+                  className={`flex items-center justify-center gap-2 font-bold text-xs px-6 py-3.5 rounded-lg shadow-sm transition-all duration-200 uppercase flex-1 w-full ${contactMode === 'email'
+                    ? 'bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-500 dark:hover:bg-blue-600'
+                    : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
+                    }`}
                 >
                   <svg className="w-4 h-4 fill-none stroke-currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -1048,18 +1280,38 @@ const DesktopView: React.FC = () => {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-200/60 dark:border-slate-900 bg-white dark:bg-slate-950 py-12 mt-16 px-12 transition-colors duration-300">
-        <div className="max-w-[1200px] mx-auto flex items-center justify-between">
-          <div className="space-y-2">
-            <span className="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white font-outfit">Duta</span>
-            <p className="text-xs text-slate-400 dark:text-slate-550 font-light">
+      <footer className="border-t border-slate-200/60 dark:border-slate-900 bg-white dark:bg-slate-950 py-10 mt-16 px-6 sm:px-12 transition-colors duration-300">
+        <div className="max-w-[1200px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div className="space-y-1 text-center sm:text-left">
+            <span className="font-extrabold text-base tracking-tight text-slate-900 dark:text-white font-outfit">Duta</span>
+            <p className="text-xs text-slate-400 dark:text-slate-500 font-light">
               &copy; 2026 IT Professional Portfolio. Built with Precision.
             </p>
           </div>
-          <div className="flex items-center gap-6 font-semibold text-sm text-slate-500 dark:text-slate-400">
-            <a href="https://www.linkedin.com/in/dutazaha/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">LinkedIn</a>
-            <a href="https://github.com/BangDuta" target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">GitHub</a>
-            <a href="https://www.instagram.com/duta.jpeg/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Instagram</a>
+
+          {/* Social Media Links with Interactive Icons */}
+          <div className="flex items-center gap-3">
+            {[
+              { icon: <GitHubIcon />, href: 'https://github.com/BangDuta', label: 'GitHub' },
+              { icon: <LinkedInIcon />, href: 'https://www.linkedin.com/in/dutazaha/', label: 'LinkedIn' },
+              { icon: <InstagramIcon />, href: 'https://www.instagram.com/duta.jpeg/', label: 'Instagram' },
+              { icon: <XIcon />, href: 'https://x.com/MuhDuta3', label: 'X (Twitter)' },
+            ].map((item) => (
+              <a
+                key={item.label}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={item.label}
+                title={item.label}
+                className="group relative flex items-center justify-center w-10 h-10 rounded-xl bg-slate-100/80 dark:bg-slate-900/80 border border-slate-200/60 dark:border-slate-800/80 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:border-blue-500/40 hover:bg-blue-50/50 dark:hover:bg-slate-800 transition-all duration-200 hover:scale-110 shadow-sm"
+              >
+                {item.icon}
+                <span className="absolute -top-8 px-2 py-0.5 bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-[10px] font-medium rounded opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-md z-50">
+                  {item.label}
+                </span>
+              </a>
+            ))}
           </div>
         </div>
       </footer>
